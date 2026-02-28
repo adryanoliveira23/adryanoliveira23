@@ -1,6 +1,6 @@
 # 👩🏻‍💻 Adryan Oliveira
 
-**`Desenvolvedor FullStack`**
+**`Desenvolvedor FullStack | Mobile`**
 
 Me chamo Adryan, tenho 19 anos e sou natural do Jaboatão dos Guararapes. Sou apaixonado por tecnologia e inovações
 
